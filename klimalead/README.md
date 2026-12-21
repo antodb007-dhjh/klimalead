@@ -4,8 +4,11 @@ Tout ce qui est propre à Klimalead est ici. Le reste du dépôt est le kit Lead
 
 | Fichier | À quoi il sert |
 |---|---|
+| [PLAN-10K.md](PLAN-10K.md) | **Le plan pour atteindre 10 000 € par mois** |
 | [OFFRE.md](OFFRE.md) | **L'offre v1, en une page** (version client : `site/offre/index.html`) |
 | [contrat/bon-de-commande.md](contrat/bon-de-commande.md) | Bon de commande et conditions de garantie (à faire relire) |
+| [contrat/continuation.md](contrat/continuation.md) | Offre récurrente après 90 jours (Continu, Continu+) |
+| [rebrand/rebrand-leadfactory.mjs](rebrand/rebrand-leadfactory.mjs) | Renomme LeadFactory OS en Klimalead (testé) |
 | [onboarding/CHECKLIST.md](onboarding/CHECKLIST.md) | De la signature au lancement en 10 jours, puis suivi jusqu'à J100 |
 | [onboarding/](onboarding/) | Questionnaire de lancement, formulaire client, accès Meta et GoHighLevel |
 | [clients/](clients/) | Modèle de dossier client (les vrais dossiers restent hors de Git) |
@@ -45,8 +48,16 @@ Le dashboard s'ouvre sur http://127.0.0.1:14320/admin/dashboard. Il reste sur to
 
 ## Renommer l'application en Klimalead
 
-Le nom « LeadFactory » est écrit dans une dizaine de fichiers de `full-app/src`. Dans ton installation, demande à l'agent CEO :
+Depuis ton installation LeadFactory OS (dossier `klimalead-os`), avec ce dépôt cloné à côté :
 
-> Remplace les textes visibles « LeadFactory » et « Lead Factory » par « Klimalead » dans full-app/src (sidebar, titres, onboarding), sans toucher aux identifiants techniques, aux licences ni aux notices. Lance ensuite npm run app:typecheck et npm run app:test, puis redémarre le logiciel.
+```bash
+node ../klimalead/klimalead/rebrand/rebrand-leadfactory.mjs --project . --name Klimalead --color "#FF5A1F"
+```
+
+```bash
+npm run app:typecheck && npm run app:test && npm run factory
+```
+
+Le script remplace les textes visibles « LeadFactory » et « Lead Factory » (menus, titres, e-mails, prompts des agents) et met l'orange Klimalead comme couleur principale. Il ne touche ni au code, ni aux variables d'environnement, ni aux licences. Ajoute `--dry-run` pour voir la liste des changements sans rien écrire. Après une mise à jour de LeadFactory OS, relance-le.
 
 La licence MIT autorise le renommage ; garde le fichier LICENSE et les notices de tiers.

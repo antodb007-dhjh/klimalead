@@ -73,6 +73,6 @@ Un seul installateur par zone (liste de codes postaux annexée au contrat), pend
 
 ## Recommandations pour toi (non affichées au client)
 
-- **La suite après 90 jours** est ton vrai revenu récurrent. Présente-la au J75, sur la base des résultats. Tarif à décider : par exemple un forfait mensuel, ou un prix par demande qualifiée.
+- **La suite après 90 jours** est ton vrai revenu récurrent : « Klimalead Continu » à 1 500 € HTVA/mois ou « Continu+ » à 2 500 € HTVA/mois avec prise de rendez-vous (proposition, à valider : `contrat/continuation.md`). Présente-la au J75, sur la base des résultats. Voir `PLAN-10K.md`.
 - **Ne baisse pas le prix pour signer.** Si un prospect hésite, renforce la garantie (critères, rapport chaque semaine), pas la remise.
 - Fais relire le contrat (`klimalead/contrat/`) avant la première signature.

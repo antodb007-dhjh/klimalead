@@ -1,6 +1,8 @@
 # Bon de commande et conditions particulières : accompagnement Klimalead 90 jours
 
 > **Modèle de travail, à faire relire par un juriste ou ton comptable avant la première signature.** Il n'a pas été validé juridiquement. Les champs entre crochets sont à remplir pour chaque client.
+>
+> Aligné sur les règles de la formation Agency Lab (module 4, leçon 7 ; module 7, checklist juridique) : contrat envoyé le jour même en signature électronique, aucun travail avant signature et paiement, et un contrat qui précise durée, périmètre, prix, conditions de garantie, délais de validation du client, conditions de sortie et propriété intellectuelle. La formation ne fournit pas de texte de contrat : ce modèle est rédigé pour la niche pompes à chaleur.
 
 ## 1. Parties
 
@@ -37,7 +39,7 @@ L'accompagnement dure **90 jours à compter de la date de lancement des campagne
 
 La TVA applicable s'ajoute aux montants. Le budget publicitaire n'est pas compris : il est payé directement par le Client à Meta.
 
-Les campagnes ne sont lancées qu'après paiement de la mise en place.
+Aucun travail ne démarre avant la signature du présent bon de commande et le paiement de la mise en place.
 
 ## 6. Demande de devis qualifiée
 
@@ -55,7 +57,7 @@ Les critères 1 et 3 reposent sur les déclarations du demandeur. Le décompte e
 
 1. Maintenir un budget publicitaire d'au moins **[30] € par jour**, sans interruption, sur son compte publicitaire Meta.
 2. Donner à Klimalead, dans les 3 jours ouvrables suivant la signature, l'accès partenaire à sa page Facebook, à son compte Instagram et à son compte publicitaire, ainsi que 5 à 10 photos de chantiers et ses certifications.
-3. Valider ou commenter les visuels et textes proposés dans les 48 heures ouvrables.
+3. Valider ou commenter les visuels et textes proposés dans les 48 heures ouvrables. Sans réponse dans les 5 jours ouvrables, ils sont réputés validés.
 4. Rappeler chaque demande qualifiée dans les **24 heures ouvrables** et en indiquer le résultat dans le CRM.
 5. Traiter les demandes conformément au RGPD et ne pas les transmettre à des tiers.
 
@@ -84,17 +86,21 @@ Klimalead est tenu d'une obligation de moyens pour la gestion des campagnes, l'o
 
 Chaque partie peut résilier en cas de manquement grave de l'autre partie, non corrigé dans les 8 jours d'une mise en demeure écrite. En cas de résiliation par le Client sans manquement de Klimalead, la mise en place reste acquise et la garantie ne s'applique pas.
 
-## 13. Droit applicable
+## 13. Après les 90 jours
+
+Le présent contrat prend fin au terme des 90 jours, sans reconduction tacite. Klimalead présente au Client, au plus tard au 75e jour, une proposition de continuation (annexe 3), que le Client est libre d'accepter ou non.
+
+## 14. Droit applicable
 
 Droit belge. Tribunaux de [arrondissement du siège de Klimalead].
 
 ---
 
-Fait à [lieu], le [date], en deux exemplaires.
+Fait à [lieu], le [date]. La signature électronique (Yousign, PandaDoc ou équivalent) vaut signature originale.
 
 | Pour Klimalead | Pour le Client |
 |---|---|
 | [nom], [fonction] | [nom], [fonction] |
 | Signature : | Signature : « Lu et approuvé » |
 
-**Annexe 1** : codes postaux de la zone. **Annexe 2** : accord de sous-traitance RGPD.
+**Annexe 1** : codes postaux de la zone. **Annexe 2** : accord de sous-traitance RGPD. **Annexe 3** : proposition de continuation (modèle : `klimalead/contrat/continuation.md`).
