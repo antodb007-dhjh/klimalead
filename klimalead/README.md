@@ -9,6 +9,7 @@ Tout ce qui est propre à Klimalead est ici. Le reste du dépôt est le kit Lead
 | [scripts/sales-call.md](scripts/sales-call.md) | Script de l'appel de vente de 20 minutes, jusqu'à la signature |
 | [scripts/suivi.md](scripts/suivi.md) | SMS et e-mails après un appel |
 | [../site/index.html](../site/index.html) | Landing page Klimalead, à configurer puis déployer |
+| [../site/demo/index.html](../site/demo/index.html) | Page démo à montrer au prospect, personnalisable en direct |
 | [../vault/offer.md](../vault/offer.md) | L'offre détaillée et ses conditions |
 | [leadfactory-profile.json](leadfactory-profile.json) | Ton brief, prêt à importer dans LeadFactory OS |
 

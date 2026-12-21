@@ -17,7 +17,7 @@ Le canal principal reste le **téléphone** (tu es à l'aise) ; l'e-mail et le S
 - [x] Liste de départ : 286 entreprises wallonnes de la liste officielle RESCert « Pompes à chaleur » (https://rescert.be/fr/list?res_category=6), collectée le 2026-12-21, classées en priorités A/B/C. Fichier privé, hors du dépôt. La taille de l'équipe n'y figure pas : la vérifier dès le premier appel. Compléter ensuite avec Google Maps et les sites des fabricants.
 - [ ] Importer la liste dans GoHighLevel (pipeline : À appeler → Joint → RDV fixé → Appel fait → Proposition → Signé / Perdu).
 - [ ] Landing page Klimalead en ligne : nom de domaine, lien d'agenda, webhook du formulaire, n° d'entreprise et coordonnées (voir `site/index.html`, constantes en bas du fichier).
-- [ ] Une page démo modèle « installateur » réutilisable, dupliquée pour chaque RDV.
+- [x] Page démo « installateur » réutilisable : `site/demo/index.html`. Panneau « Personnaliser la démo » (entreprise, ville, codes postaux, couleur) à remplir avant ou pendant l'appel ; la fiche de lead qualifiée s'affiche en direct.
 - [ ] Contrat simple et facture de mise en place prêts (conditions de garantie de `vault/offer.md`). Faire relire le contrat.
 
 ## Semaines 1 à 3 : la routine quotidienne
