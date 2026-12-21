@@ -4,6 +4,12 @@ Tout ce qui est propre à Klimalead est ici. Le reste du dépôt est le kit Lead
 
 | Fichier | À quoi il sert |
 |---|---|
+| [OFFRE.md](OFFRE.md) | **L'offre v1, en une page** (version client : `site/offre/index.html`) |
+| [contrat/bon-de-commande.md](contrat/bon-de-commande.md) | Bon de commande et conditions de garantie (à faire relire) |
+| [onboarding/CHECKLIST.md](onboarding/CHECKLIST.md) | De la signature au lancement en 10 jours, puis suivi jusqu'à J100 |
+| [onboarding/](onboarding/) | Questionnaire de lancement, formulaire client, accès Meta et GoHighLevel |
+| [clients/](clients/) | Modèle de dossier client (les vrais dossiers restent hors de Git) |
+| [SKILLS-KLIMALEAD.md](SKILLS-KLIMALEAD.md) | Les 23 skills par étape, avec les consignes à copier |
 | [PLAN-3-CLIENTS.md](PLAN-3-CLIENTS.md) | Le sprint pour signer les 3 premiers clients, avec la routine du jour |
 | [scripts/cold-call.md](scripts/cold-call.md) | Script d'appel à froid et réponses aux objections |
 | [scripts/sales-call.md](scripts/sales-call.md) | Script de l'appel de vente de 20 minutes, jusqu'à la signature |

@@ -1,4 +1,6 @@
-# Offre Klimalead (proposition de travail, non validée)
+# Offre Klimalead
+
+Statut : **v1 retenue le 2026-12-21** (délégation du propriétaire). Version courte et définitive : `klimalead/OFFRE.md`. Ce document garde l'analyse et les options.
 
 Préparée le 2026-12-21 à partir du brief du propriétaire, avec le skill `agency-offer-design`. Les éléments commerciaux restent à valider par le propriétaire ; rien ici n'est une décision enregistrée dans `Decisions.md`.
 
