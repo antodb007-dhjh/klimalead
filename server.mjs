@@ -13,7 +13,7 @@ try {
     // PORT=0 laisse le système choisir : on affiche le port réellement attribué.
     const bound = app.server.address();
     const shown = bound && typeof bound === 'object' ? bound.port : PORT;
-    console.log(`LeadFactory OSS démarre sur http://${HOST}:${shown}`);
+    console.log(`Klimalead (LeadFactory OSS) démarre sur http://${HOST}:${shown}`);
     console.log(`Données : ${app.dataDir}/db.json (verrou : db.lock, connexions IA : connections.json)`);
     console.log('Ctrl+C pour arrêter.');
   });

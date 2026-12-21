@@ -56,12 +56,12 @@ Recommandation : l'inclure pendant les 90 jours, comme outil de suivi plutôt qu
 - Temps de mise en place par client : TODO h
 - Temps de suivi par semaine et par client : TODO h
 - Coûts outils par client (GHL, IA, création) : TODO €
-- Budget pub minimum demandé au client : TODO € / mois
+- Budget pub minimum demandé au client : piste du propriétaire 20 à 30 € / jour (≈ 600 à 900 € / mois, ≈ 1 800 à 2 700 € sur 90 jours). Implication : 20 leads qualifiés exigent un coût par lead qualifié d'environ 90 à 135 € maximum, à vérifier sur les premières semaines
 - Nombre de clients gérables simultanément : TODO
 
 ## Questions ouvertes
 
-1. Budget publicitaire minimum exigé ?
+1. Budget publicitaire minimum : 20 à 30 € / jour envisagé, à confirmer et à inscrire au contrat comme condition de garantie.
 2. Validation de la définition de « lead qualifié » et de la promesse de 20 en 90 jours : aucune donnée de coût par lead en Wallonie n'est disponible ici ; la valider après un premier test ou avec le budget envisagé.
 3. GHL facturé ou non après les 90 jours ?
 4. Contrat et conditions de garantie : relecture juridique conseillée.
