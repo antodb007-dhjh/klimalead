@@ -14,7 +14,7 @@ Le canal principal reste le **téléphone** (tu es à l'aise) ; l'e-mail et le S
 
 ## Semaine 0 (2 jours) : la machine
 
-- [ ] Liste de 150 à 200 installateurs wallons de 2 à 10 personnes : Google Maps (« pompe à chaleur » + ville), Pages d'Or, sites des fabricants (installateurs partenaires), registre BCE. Colonnes : entreprise, ville, téléphone, site, nom du gérant si visible, source, date, statut.
+- [x] Liste de départ : 286 entreprises wallonnes de la liste officielle RESCert « Pompes à chaleur » (https://rescert.be/fr/list?res_category=6), collectée le 2026-12-21, classées en priorités A/B/C. Fichier privé, hors du dépôt. La taille de l'équipe n'y figure pas : la vérifier dès le premier appel. Compléter ensuite avec Google Maps et les sites des fabricants.
 - [ ] Importer la liste dans GoHighLevel (pipeline : À appeler → Joint → RDV fixé → Appel fait → Proposition → Signé / Perdu).
 - [ ] Landing page Klimalead en ligne : nom de domaine, lien d'agenda, webhook du formulaire, n° d'entreprise et coordonnées (voir `site/index.html`, constantes en bas du fichier).
 - [ ] Une page démo modèle « installateur » réutilisable, dupliquée pour chaque RDV.
